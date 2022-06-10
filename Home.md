@@ -5,13 +5,12 @@
 
 Quart-Nextcord is an extension for Discord OAuth2 using nextcord.
 
-
 ## Contents
-* [Introduction](#)
-* [API Reference](#)
+* [Introduction](https://quart-nextcord.readthedocs.io/en/latest/introduction.html)
+* [API Reference](https://quart-nextcord.readthedocs.io/en/latest/api.html)
 
 ## Credits
 
-This is a maintained fork of Quart-Discord.
+This is a maintained fork of [Quart-Discord](https://quart-discord.rtfd.io/en/latest)
 
 
